@@ -1,0 +1,23 @@
+# Product catalog for the E-commerce System
+# Lines starting with # are comments and are ignored.
+# Column layout depends on the product type:
+#   ELECTRONICS,id,name,price,description,stock,brand,warrantyMonths
+#   CLOTHING,id,name,price,description,stock,size,color,material
+#   BOOK,id,name,price,description,stock,author,isbn,pages,genre
+# Do not use commas inside any text field.
+
+ELECTRONICS,E001,Smartphone X,50000,Latest smartphone with 5G,50,TechBrand,24
+ELECTRONICS,E002,Wireless Earbuds,3499,Noise cancelling earbuds,120,SoundWave,12
+ELECTRONICS,E003,Laptop Pro 14,75000,14-inch laptop with 16GB RAM and 512GB SSD,25,CompuTech,36
+ELECTRONICS,E004,Smart Watch,8999,Fitness tracking smart watch,60,FitTech,12
+ELECTRONICS,E005,Bluetooth Speaker,2499,Portable waterproof speaker,80,SoundWave,12
+
+CLOTHING,C001,Cotton T-Shirt,1200,100% Cotton T-Shirt,100,M,Blue,Cotton
+CLOTHING,C002,Denim Jeans,2499,Slim fit stretch denim jeans,70,32,Dark Blue,Denim
+CLOTHING,C003,Winter Hoodie,1999,Warm fleece hoodie,40,L,Grey,Fleece
+CLOTHING,C004,Running Shorts,899,Lightweight sports shorts,90,M,Black,Polyester
+
+BOOK,B001,Java Programming,800,Learn Java from scratch,75,John Doe,978-3-16-148410-0,400,Programming
+BOOK,B002,Data Structures Made Easy,650,Beginner friendly guide to data structures,60,Jane Smith,978-1-23-456789-7,350,Programming
+BOOK,B003,The Alchemist,350,A novel about following your dreams,200,Paulo Coelho,978-0-06-112241-5,208,Fiction
+BOOK,B004,Atomic Habits,499,Build good habits and break bad ones,150,James Clear,978-0-7352-1129-2,320,Self-Help

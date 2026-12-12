@@ -1,0 +1,111 @@
+
+--- Inheritance and polymorphism ---
+PASS  Electronics discount is 10%
+PASS  Clothing discount is 15%
+PASS  Book discount is 10%
+PASS  Final price = price - discount (electronics)
+PASS  Electronics tax is 18% of final price
+PASS  Clothing tax is 12% of final price
+PASS  Book tax is 5% of final price
+PASS  Same Product reference gives category-specific names
+PASS  Subclass objects are Products (is-a)
+
+--- Product validation and stock ---
+PASS  Zero price is rejected
+PASS  Negative stock is rejected
+PASS  Empty ID is rejected
+PASS  reduceStock lowers stock
+PASS  Cannot sell more than in stock
+PASS  increaseStock raises stock
+PASS  Static counter increases with each new product
+
+--- ProductFactory (CSV parsing) ---
+PASS  Electronics line creates ElectronicsProduct
+PASS  Clothing line creates ClothingProduct
+PASS  Book line creates BookProduct
+PASS  Type is case-insensitive
+PASS  Unknown type is rejected
+PASS  Too few columns is rejected
+PASS  Bad number is rejected
+PASS  Missing category columns is rejected
+
+--- ProductCatalog ---
+PASS  findById ignores case
+PASS  Unknown ID throws ProductNotFoundException
+PASS  Duplicate ID is rejected
+PASS  Search finds by part of name
+PASS  Search with no match returns empty list
+PASS  Category filter works
+PASS  Three distinct categories listed
+
+--- ShoppingCart ---
+PASS  New cart is empty
+PASS  Adding an item makes the cart non-empty
+PASS  Adding the same product merges quantities
+PASS  Cannot add more than stock
+PASS  Quantity zero is rejected
+PASS  Subtotal uses discounted prices (5 x 1020)
+PASS  Tax uses the 12% clothing rate
+PASS  Free shipping at or above threshold
+PASS  Shipping is still free at subtotal 1020 (limit is 1000)
+PASS  Shipping fee applies below threshold (subtotal 450)
+PASS  Grand total = subtotal + tax + shipping
+PASS  Mixed categories: each uses its own tax rate
+PASS  Updating a missing product fails
+PASS  Quantity 0 removes the line
+PASS  removeItem returns true when removed
+PASS  removeItem returns false when absent
+PASS  Empty cart has zero shipping
+
+--- Payments ---
+PASS  Valid UPI payment returns a transaction ID
+PASS  Transaction IDs are unique
+PASS  Invalid UPI ID fails
+PASS  Zero amount fails
+PASS  Valid card payment succeeds
+PASS  Card shows only the last 4 digits
+PASS  Short card number fails
+PASS  Missing card holder fails
+PASS  Cash on Delivery works below the limit
+PASS  Cash on Delivery refused above the limit
+
+--- Orders ---
+PASS  Checkout with empty cart fails
+PASS  Failed payment throws PaymentFailedException
+PASS  Failed payment leaves stock unchanged
+PASS  Failed payment keeps the cart
+PASS  Order starts as CONFIRMED
+PASS  Order total matches the cart total
+PASS  Stock is reduced after the order
+PASS  Cart is emptied after the order
+PASS  Order is stored for the customer
+PASS  Another customer cannot see the order
+PASS  Confirmed order can be cancelled
+PASS  Cancelling restores stock
+PASS  Cancelled order has CANCELLED status
+PASS  Cancelled order cannot be cancelled again
+PASS  Status advances CONFIRMED to SHIPPED
+PASS  Shipped order cannot be cancelled
+PASS  DELIVERED is the final status
+PASS  Order IDs are unique
+PASS  COD refused for a large order (about 53100)
+PASS  Refused COD order keeps the cart
+
+--- Customers and wishlist ---
+PASS  E-mail is stored in lower case
+PASS  Customer IDs start with CUST
+PASS  Login lookup ignores case
+PASS  Duplicate e-mail is rejected
+PASS  Invalid e-mail is rejected
+PASS  Short phone number is rejected
+PASS  Empty name is rejected
+PASS  Wishlist add succeeds
+PASS  Wishlist rejects duplicates
+PASS  Wishlist contains is case-insensitive
+PASS  Wishlist remove succeeds
+PASS  Wishlist is empty again
+
+==============================
+Tests passed: 90
+Tests failed: 0
+==============================

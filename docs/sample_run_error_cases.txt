@@ -1,0 +1,269 @@
+Loaded 13 products from data/products.csv
+
+=== E-COMMERCE SYSTEM ===
+
+--- WELCOME ---
+1. Login (existing customer)
+2. Register (new customer)
+0. Exit
+Enter your choice: 2
+
+=== NEW CUSTOMER REGISTRATION ===
+Full name: Asha Kumar
+E-mail: asha
+Phone (10 digits): 9123456780
+Delivery address: 5 Lake View, Coimbatore
+Registration failed: 'asha' is not a valid e-mail address.
+
+--- WELCOME ---
+1. Login (existing customer)
+2. Register (new customer)
+0. Exit
+Enter your choice: 2
+
+=== NEW CUSTOMER REGISTRATION ===
+Full name: Asha Kumar
+E-mail: asha@example.com
+Phone (10 digits): 9123456780
+Delivery address: 5 Lake View, Coimbatore
+Registration successful! Your customer ID is CUST102.
+
+=== MAIN MENU (Asha Kumar) ===
+1. Browse products
+2. Search products
+3. Add to cart
+4. View cart
+5. Update / remove cart items
+6. Wishlist
+7. Checkout
+8. My orders
+9. My profile
+10. Logout
+0. Exit
+Enter your choice: 7
+Your cart is empty. Add products before checkout.
+
+=== MAIN MENU (Asha Kumar) ===
+1. Browse products
+2. Search products
+3. Add to cart
+4. View cart
+5. Update / remove cart items
+6. Wishlist
+7. Checkout
+8. My orders
+9. My profile
+10. Logout
+0. Exit
+Enter your choice: 2
+Enter a word from the product name: watch
+
+=== AVAILABLE PRODUCTS ===
+ID     Name                     Category           Price   Discount       Final  Stock
+------------------------------------------------------------------------------
+E004   Smart Watch              Electronics     ₹8999.00    ₹899.90    ₹8099.10     60
+Enter a product ID for full details (or press Enter to go back): 
+
+=== MAIN MENU (Asha Kumar) ===
+1. Browse products
+2. Search products
+3. Add to cart
+4. View cart
+5. Update / remove cart items
+6. Wishlist
+7. Checkout
+8. My orders
+9. My profile
+10. Logout
+0. Exit
+Enter your choice: 3
+Enter Product ID to add: E003
+Enter quantity (1-20): 20
+Added 20 x Laptop Pro 14 to your cart.
+
+=== MAIN MENU (Asha Kumar) ===
+1. Browse products
+2. Search products
+3. Add to cart
+4. View cart
+5. Update / remove cart items
+6. Wishlist
+7. Checkout
+8. My orders
+9. My profile
+10. Logout
+0. Exit
+Enter your choice: 3
+Enter Product ID to add: E003
+Enter quantity (1-20): 10
+Could not add to cart: Not enough stock for 'Laptop Pro 14'. Requested: 30, available: 25.
+
+=== MAIN MENU (Asha Kumar) ===
+1. Browse products
+2. Search products
+3. Add to cart
+4. View cart
+5. Update / remove cart items
+6. Wishlist
+7. Checkout
+8. My orders
+9. My profile
+10. Logout
+0. Exit
+Enter your choice: 7
+
+=== SHOPPING CART ===
+ID     Name                       Unit Price   Qty     Line Total
+------------------------------------------------------------------------------
+E003   Laptop Pro 14               ₹67500.00    20    ₹1350000.00
+------------------------------------------------------------------------------
+Subtotal (after discounts):    ₹1350000.00
+Tax (GST):                     ₹243000.00
+Shipping:                      FREE
+TOTAL TO PAY:                  ₹1593000.00
+
+Payment options:
+1. UPI
+2. Credit / Debit card
+3. Cash on Delivery
+0. Cancel
+Enter your choice: 3
+Pay ₹1593000.00 using Cash on Delivery? (y/n): y
+Checkout could not be completed. Payment failed: Cash on Delivery is only available up to ₹50000.00.
+
+=== MAIN MENU (Asha Kumar) ===
+1. Browse products
+2. Search products
+3. Add to cart
+4. View cart
+5. Update / remove cart items
+6. Wishlist
+7. Checkout
+8. My orders
+9. My profile
+10. Logout
+0. Exit
+Enter your choice: 7
+
+=== SHOPPING CART ===
+ID     Name                       Unit Price   Qty     Line Total
+------------------------------------------------------------------------------
+E003   Laptop Pro 14               ₹67500.00    20    ₹1350000.00
+------------------------------------------------------------------------------
+Subtotal (after discounts):    ₹1350000.00
+Tax (GST):                     ₹243000.00
+Shipping:                      FREE
+TOTAL TO PAY:                  ₹1593000.00
+
+Payment options:
+1. UPI
+2. Credit / Debit card
+3. Cash on Delivery
+0. Cancel
+Enter your choice: 1
+Enter UPI ID (example: name@bank): asha@bank
+Pay ₹1593000.00 using UPI? (y/n): y
+
+=== ORDER DETAILS ===
+Order ID:       ORD1000
+Order Date:     12 Dec 2026, 02:42
+Customer:       Asha Kumar (CUST102)
+Deliver to:     5 Lake View, Coimbatore
+Payment:        UPI - UPI ID: asha@bank
+Transaction ID: TXN5000
+Status:         Confirmed
+
+ID     Name                       Unit Price   Qty     Line Total
+------------------------------------------------------------------------------
+E003   Laptop Pro 14               ₹67500.00    20    ₹1350000.00
+------------------------------------------------------------------------------
+Subtotal (after discounts):    ₹1350000.00
+Tax (GST):                     ₹243000.00
+Shipping:                      FREE
+FINAL AMOUNT:                  ₹1593000.00
+
+ORDER CONFIRMED! Thank you for your order.
+
+=== MAIN MENU (Asha Kumar) ===
+1. Browse products
+2. Search products
+3. Add to cart
+4. View cart
+5. Update / remove cart items
+6. Wishlist
+7. Checkout
+8. My orders
+9. My profile
+10. Logout
+0. Exit
+Enter your choice: 8
+
+=== MY ORDERS ===
+Order    Date                Units          Total  Status    
+------------------------------------------------------------------------------
+ORD1000  12 Dec 2026, 02:42     20    ₹1593000.00  Confirmed 
+
+1. View order details
+2. Cancel an order
+3. Advance order status (demo of order tracking)
+0. Back
+Enter your choice: 3
+Enter Order ID: ORD1000
+Order ORD1000 is now: Shipped
+
+=== MAIN MENU (Asha Kumar) ===
+1. Browse products
+2. Search products
+3. Add to cart
+4. View cart
+5. Update / remove cart items
+6. Wishlist
+7. Checkout
+8. My orders
+9. My profile
+10. Logout
+0. Exit
+Enter your choice: 8
+
+=== MY ORDERS ===
+Order    Date                Units          Total  Status    
+------------------------------------------------------------------------------
+ORD1000  12 Dec 2026, 02:42     20    ₹1593000.00  Shipped   
+
+1. View order details
+2. Cancel an order
+3. Advance order status (demo of order tracking)
+0. Back
+Enter your choice: 2
+Enter Order ID: ORD1000
+This order can no longer be cancelled (status: Shipped).
+
+=== MAIN MENU (Asha Kumar) ===
+1. Browse products
+2. Search products
+3. Add to cart
+4. View cart
+5. Update / remove cart items
+6. Wishlist
+7. Checkout
+8. My orders
+9. My profile
+10. Logout
+0. Exit
+Enter your choice: 10
+Logged out. See you soon, Asha Kumar!
+
+--- WELCOME ---
+1. Login (existing customer)
+2. Register (new customer)
+0. Exit
+Enter your choice: 1
+Enter your registered e-mail: nobody@example.com
+No customer found with that e-mail. Please register first.
+
+--- WELCOME ---
+1. Login (existing customer)
+2. Register (new customer)
+0. Exit
+Enter your choice: 0
+Thank you for visiting. Goodbye!
